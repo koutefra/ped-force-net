@@ -1,9 +1,12 @@
 # 🧠 PedForceNet
 
 > **Official implementation of the paper**  
-> **“Deep Learning Approach to Force-Based Modeling of Pedestrian Flow in Bottleneck Scenarios”**  
+> **[“Deep Learning Approach to Force-Based Modeling of Pedestrian Flow in Bottleneck Scenarios”](https://doi.org/10.14311/APP.2026.57.0061)**  
 > *František Dušek, Daniel Vašata, Pavel Hrabák*  
-> Faculty of Information Technology, Czech Technical University in Prague, 2025
+> *Acta Polytechnica CTU Proceedings* **57**, 61–71 (2026) — Pedestrian and Evacuation Dynamics 2025  
+> Czech Technical University in Prague
+
+---
 
 ---
 
